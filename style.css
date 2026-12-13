@@ -1,0 +1,100 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f3f3;
+    padding: 20px;
+}
+
+.container {
+    max-width: 400px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 30px auto;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    margin: 15px 0 6px;
+}
+
+#studentName {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.menu {
+    margin-top: 25px;
+}
+
+.menu-heading {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.menu label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu input {
+    width: 55px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #e9e9e9;
+}
+
+#result {
+    margin-top: 20px;
+    line-height: 1.6;
+}
+
+.bill {
+    border-top: 1px solid #ddd;
+    padding-top: 15px;
+}
+
+.bill h3 {
+    font-weight: normal;
+}
+
+.bill-total {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.success {
+    color: green;
+}
+
+.error {
+    color: red;
+}

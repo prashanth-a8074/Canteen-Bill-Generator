@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Geetanjali Canteen Bill Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Geetanjali Canteen</h2>
+
+        <label for="studentName">Student name</label>
+        <input type="text" id="studentName" value="Ravi Kumar">
+
+        <div class="menu">
+
+            <div class="menu-heading">
+                <span>Item</span>
+                <span>Qty</span>
+            </div>
+
+            <label>
+                Veg biryani ₹120
+                <input type="number" id="biryani" value="2" min="0" step="1">
+            </label>
+
+            <label>
+                Masala dosa ₹60
+                <input type="number" id="dosa" value="0" min="0" step="1">
+            </label>
+
+            <label>
+                Tea ₹15
+                <input type="number" id="tea" value="1" min="0" step="1">
+            </label>
+
+        </div>
+
+        <button onclick="generateBill()">Generate bill</button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
